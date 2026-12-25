@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+forest_scouting_core/__init__.py
+forest_scouting_core/feedback_updater_node.py
+forest_scouting_core/py.typed
+forest_scouting_core/scout_dispatcher_node.py
+forest_scouting_core/sector_scorer_node.py
+forest_scouting_core.egg-info/PKG-INFO
+forest_scouting_core.egg-info/SOURCES.txt
+forest_scouting_core.egg-info/dependency_links.txt
+forest_scouting_core.egg-info/entry_points.txt
+forest_scouting_core.egg-info/requires.txt
+forest_scouting_core.egg-info/top_level.txt
+forest_scouting_core.egg-info/zip-safe
+resource/forest_scouting_core

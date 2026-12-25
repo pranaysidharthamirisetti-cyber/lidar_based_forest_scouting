@@ -1,0 +1,4 @@
+[console_scripts]
+feedback_updater_node = forest_scouting_core.feedback_updater_node:main
+scout_dispatcher_node = forest_scouting_core.scout_dispatcher_node:main
+sector_scorer_node = forest_scouting_core.sector_scorer_node:main

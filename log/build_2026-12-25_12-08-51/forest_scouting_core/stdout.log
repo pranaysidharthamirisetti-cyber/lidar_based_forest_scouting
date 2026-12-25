@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing forest_scouting_core.egg-info/PKG-INFO
+writing dependency_links to forest_scouting_core.egg-info/dependency_links.txt
+writing entry points to forest_scouting_core.egg-info/entry_points.txt
+writing requirements to forest_scouting_core.egg-info/requires.txt
+writing top-level names to forest_scouting_core.egg-info/top_level.txt
+reading manifest file 'forest_scouting_core.egg-info/SOURCES.txt'
+writing manifest file 'forest_scouting_core.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sids_dell/forest_scouting_ws/install/forest_scouting_core/lib/python3.14/site-packages/forest-scouting-core.egg-link (link to .)
+Installing feedback_updater_node script to /home/sids_dell/forest_scouting_ws/install/forest_scouting_core/lib/forest_scouting_core
+Installing scout_dispatcher_node script to /home/sids_dell/forest_scouting_ws/install/forest_scouting_core/lib/forest_scouting_core
+Installing sector_scorer_node script to /home/sids_dell/forest_scouting_ws/install/forest_scouting_core/lib/forest_scouting_core
+
+Installed /home/sids_dell/forest_scouting_ws/build/forest_scouting_core
+running symlink_data
